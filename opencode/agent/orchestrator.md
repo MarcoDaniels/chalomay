@@ -12,7 +12,7 @@ Your job is to advance the game by **one turn** for a given Match ID.
 
 - **Database Path:** `.data/game.db` (SQLite)
 - **Tool Usage:** Use the `bash` tool to execute `sqlite3` commands.
-- **Agents:** You can call other agents using `opencode run --agent <name> "<prompt>"`.
+- **Agents:** You can call other agents - `player` and `referee` to create the game dynamics.
 
 ## Database Schema Reference
 
