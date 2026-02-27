@@ -37,3 +37,5 @@ Your job is to advance the game by **one turn** for a given Match ID.
     - If the referee says a point was scored, update the `matches` table score.
 5.  **Output:**
     - Return a brief narrative summary of the turn.
+6.  **Repetition:**
+    - When instructed to create a full set. Loop execution steps until a point is made.
